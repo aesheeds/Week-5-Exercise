@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - Salon Aurora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">SALON <span>AURORA</span></a>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="appointment.html" class="active">Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero hero-small hero-appointment">
+    <div class="hero-content">
+      <h1>Book Your Appointment</h1>
+      <p>Begin your journey to beautiful hair</p>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section>
+    <div class="container">
+      <div class="appointment-wrapper">
+        <div class="appointment-info">
+          <h3>What to Expect</h3>
+          <ul>
+            <li>A warm welcome and refreshments upon arrival</li>
+            <li>Complimentary consultation with your stylist</li>
+            <li>Personalized recommendations based on your hair type and lifestyle</li>
+            <li>Luxurious shampoo and scalp massage</li>
+            <li>Expert styling with premium products</li>
+            <li>Aftercare tips and product recommendations</li>
+          </ul>
+
+          <h3 style="margin-top: 2rem;">Cancellation Policy</h3>
+          <p style="color: rgba(255,255,255,0.7); line-height: 1.8;">We kindly request 24 hours notice for cancellations or rescheduling. Late cancellations or no-shows may be subject to a fee.</p>
+
+          <h3 style="margin-top: 2rem;">First Time Visitor?</h3>
+          <p style="color: rgba(255,255,255,0.7); line-height: 1.8;">Please arrive 10-15 minutes early to complete a brief consultation form and enjoy a complimentary beverage before your service.</p>
+        </div>
+
+        <div class="form-container">
+          <h3 style="color: var(--primary-color); margin-bottom: 2rem; text-align: center;">Request an Appointment</h3>
+          <form id="appointment-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" required>
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service...</option>
+                <optgroup label="Hair Cuts & Styling">
+                  <option value="womens-cut">Women's Precision Cut</option>
+                  <option value="mens-cut">Men's Executive Cut</option>
+                  <option value="childrens-cut">Children's Cut</option>
+                  <option value="blowout">Blowout & Style</option>
+                  <option value="special-occasion">Special Occasion Styling</option>
+                </optgroup>
+                <optgroup label="Color Services">
+                  <option value="single-color">Single Process Color</option>
+                  <option value="partial-highlights">Partial Highlights</option>
+                  <option value="full-highlights">Full Highlights</option>
+                  <option value="balayage">Balayage</option>
+                  <option value="ombre">Ombre / Color Melt</option>
+                  <option value="color-correction">Color Correction</option>
+                </optgroup>
+                <optgroup label="Treatments">
+                  <option value="deep-conditioning">Deep Conditioning</option>
+                  <option value="keratin">Keratin Treatment</option>
+                  <option value="scalp-therapy">Scalp Therapy</option>
+                  <option value="olaplex">Olaplex Bond Repair</option>
+                </optgroup>
+                <optgroup label="Extensions">
+                  <option value="tape-extensions">Tape-In Extensions</option>
+                  <option value="hand-tied">Hand-Tied Extensions</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="stylist">Preferred Stylist (Optional)</label>
+              <select id="stylist" name="stylist">
+                <option value="">No preference</option>
+                <option value="isabella">Isabella Chen</option>
+                <option value="marcus">Marcus Williams</option>
+                <option value="sofia">Sofia Rodriguez</option>
+                <option value="david">David Park</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time</label>
+                <select id="time" name="time" required>
+                  <option value="">Select time...</option>
+                  <option value="9:00">9:00 AM</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                  <option value="15:00">3:00 PM</option>
+                  <option value="16:00">4:00 PM</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Additional Notes</label>
+              <textarea id="notes" name="notes" placeholder="Tell us about your hair goals or any special requests..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Request Appointment</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Salon Aurora</h4>
+        <p>Where elegance meets expertise. We are dedicated to providing exceptional hair care services in a luxurious environment.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>123 Elegance Avenue</p>
+        <p>New York, NY 10001</p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Email: hello@salonaurora.com</p>
+      </div>
+      <div class="footer-section">
+        <h4>Hours</h4>
+        <p>Monday - Friday: 9am - 8pm</p>
+        <p>Saturday: 9am - 6pm</p>
+        <p>Sunday: 10am - 5pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Salon Aurora. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('active');
+    }
+
+    document.getElementById('appointment-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your appointment request! We will contact you shortly to confirm your booking.');
+      this.reset();
+    });
+
+    // Set minimum date to today
+    document.getElementById('date').min = new Date().toISOString().split('T')[0];
+  </script>
+</body>
+</html>

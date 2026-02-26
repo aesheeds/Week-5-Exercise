@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"\" \"D:\\\\Users\\\\shenu\\\\Documents\\\\Week 2 Exercise\\\\index.html\")"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "nanobanana"
+  ],
+  "enableAllProjectMcpServers": true
+}
